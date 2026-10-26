@@ -1,4 +1,4 @@
-import React, { useRef } from 'react';
+import React, { useEffect, useRef } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
@@ -22,14 +22,83 @@ const clients = [
 
 const HappyClients: React.FC = () => {
   const trackRef = useRef<HTMLDivElement>(null);
+  const groupRef = useRef<HTMLDivElement>(null);
+  const pausedRef = useRef(false);
+  const resumeTimerRef = useRef<number | undefined>(undefined);
+
+  useEffect(() => {
+    const track = trackRef.current;
+    const group = groupRef.current;
+    if (!track || !group) return;
+
+    const loopWidth = () => group.getBoundingClientRect().width;
+    track.scrollLeft = loopWidth();
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    let frame = 0;
+    let previousTime = 0;
+    const pixelsPerMillisecond = 0.055;
+
+    const animate = (time: number) => {
+      const width = loopWidth();
+      if (previousTime && !pausedRef.current && width > 0) {
+        track.scrollLeft -= (time - previousTime) * pixelsPerMillisecond;
+        if (track.scrollLeft <= 0) track.scrollLeft += width;
+        else if (track.scrollLeft >= width * 2) track.scrollLeft -= width;
+      }
+      previousTime = time;
+      frame = window.requestAnimationFrame(animate);
+    };
+
+    frame = window.requestAnimationFrame(animate);
+    const handleResize = () => {
+      track.scrollLeft = loopWidth();
+      previousTime = 0;
+    };
+    window.addEventListener('resize', handleResize);
+
+    return () => {
+      window.cancelAnimationFrame(frame);
+      window.removeEventListener('resize', handleResize);
+      if (resumeTimerRef.current !== undefined) window.clearTimeout(resumeTimerRef.current);
+    };
+  }, []);
 
   const scrollClients = (direction: -1 | 1) => {
     if (!trackRef.current) return;
+    pausedRef.current = true;
+    if (resumeTimerRef.current !== undefined) window.clearTimeout(resumeTimerRef.current);
     trackRef.current.scrollBy({
       left: direction * trackRef.current.clientWidth * 0.82,
       behavior: 'smooth',
     });
+    resumeTimerRef.current = window.setTimeout(() => {
+      pausedRef.current = false;
+    }, 1800);
   };
+
+  const renderClientGroup = (groupIndex: number) => (
+    <div
+      className="happy-clients-group"
+      key={`group-${groupIndex}`}
+      ref={groupIndex === 0 ? groupRef : undefined}
+      aria-hidden={groupIndex > 0}
+    >
+      {clients.map((client) => (
+        <article className="happy-client-card" key={`${groupIndex}-${client.name}`}>
+          <div className="happy-client-logo">
+            <img src={`/images/client-logos/${client.logo}`} alt={groupIndex === 0 ? `${client.name} logo` : ''} loading="lazy" />
+          </div>
+          <div className="happy-client-copy">
+            <h3>{client.name}</h3>
+            <p className="happy-client-focus">{client.focus}</p>
+            <p className="happy-client-location">{client.location}</p>
+            <span className="happy-client-link">Client partnership <ArrowUpRight aria-hidden="true" /></span>
+          </div>
+        </article>
+      ))}
+    </div>
+  );
 
   return (
     <section id="happy-clients" className="happy-clients-section" aria-labelledby="happy-clients-title">
@@ -50,20 +119,14 @@ const HappyClients: React.FC = () => {
           </div>
         </header>
 
-        <div className="happy-clients-track" ref={trackRef} aria-label="Client companies">
-          {clients.map((client) => (
-            <article className="happy-client-card" key={client.name}>
-              <div className="happy-client-logo">
-                <img src={`/images/client-logos/${client.logo}`} alt={`${client.name} logo`} loading="lazy" />
-              </div>
-              <div className="happy-client-copy">
-                <h3>{client.name}</h3>
-                <p className="happy-client-focus">{client.focus}</p>
-                <p className="happy-client-location">{client.location}</p>
-                <span className="happy-client-link">Client partnership <ArrowUpRight aria-hidden="true" /></span>
-              </div>
-            </article>
-          ))}
+        <div
+          className="happy-clients-track"
+          ref={trackRef}
+          aria-label="Client companies"
+          onMouseEnter={() => { pausedRef.current = true; }}
+          onMouseLeave={() => { pausedRef.current = false; }}
+        >
+          {[0, 1, 2].map(renderClientGroup)}
         </div>
       </div>
     </section>

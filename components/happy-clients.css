@@ -80,26 +80,37 @@
 }
 
 .happy-clients-track {
-  display: grid;
-  grid-auto-columns: calc((100% - 3.3rem) / 4);
-  grid-auto-flow: column;
-  gap: 1.1rem;
+  display: flex;
+  width: 100%;
   overflow-x: auto;
+  overflow-y: hidden;
   padding: .25rem .15rem 1rem;
-  scroll-behavior: smooth;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(130, 183, 238, .5) transparent;
+  scroll-behavior: auto;
+  scroll-snap-type: none;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.happy-clients-track::-webkit-scrollbar {
+  display: none;
+}
+
+.happy-clients-group {
+  display: flex;
+  flex: 0 0 auto;
+  width: max-content;
+  gap: 1.1rem;
+  padding-right: 1.1rem;
 }
 
 .happy-client-card {
   min-width: 0;
+  flex: 0 0 calc((min(82rem, 100vw - 3rem) - 3.3rem) / 4);
   overflow: hidden;
   border: 1px solid rgba(157, 194, 239, .28);
   border-radius: 1.1rem;
   background: linear-gradient(155deg, rgba(30, 60, 99, .92), rgba(12, 28, 55, .96));
   box-shadow: 0 18px 38px rgba(0, 5, 18, .28), inset 0 1px rgba(255, 255, 255, .08);
-  scroll-snap-align: start;
   transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
 }
 
@@ -172,8 +183,8 @@
 }
 
 @media (max-width: 900px) {
-  .happy-clients-track {
-    grid-auto-columns: calc((100% - 1.1rem) / 2);
+  .happy-client-card {
+    flex-basis: calc((min(82rem, 100vw - 3rem) - 1.1rem) / 2);
   }
 }
 
@@ -210,9 +221,13 @@
     height: 2.3rem;
   }
 
-  .happy-clients-track {
-    grid-auto-columns: 82%;
+  .happy-clients-group {
     gap: .9rem;
+    padding-right: .9rem;
+  }
+
+  .happy-client-card {
+    flex-basis: 82vw;
   }
 }
 

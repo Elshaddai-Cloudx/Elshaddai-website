@@ -1,5 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { CheckCircle2, Loader2, Mail, MapPin, Phone } from 'lucide-react';
+import ContactDetailsFields from '../../components/ContactDetailsFields';
 import './home.css';
 
 const Contact: React.FC = () => {
@@ -23,7 +24,13 @@ const Contact: React.FC = () => {
           Accept: 'application/json',
         },
         body: JSON.stringify({
-          ...values,
+          name: `${values.title} ${values.name}`,
+          email: values.email,
+          country: values.country_name,
+          phone: `${values.country_code} ${values.phone}`,
+          designation: values.designation,
+          subject: values.subject,
+          message: values.message,
           _replyto: values.email,
           _subject: `Website inquiry: ${values.subject || 'General'}`,
         }),
@@ -77,14 +84,11 @@ const Contact: React.FC = () => {
             <div className="glass p-8 lg:p-12 rounded-[40px] border-white/10">
               <form ref={formRef} onSubmit={handleSubmit} className="space-y-6">
                 <input type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <div className="space-y-2"><label className="text-sm font-medium text-slate-300">Name</label><input name="name" required type="text" className="w-full bg-slate-900/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-rose-500" placeholder="John Doe" /></div>
-                  <div className="space-y-2"><label className="text-sm font-medium text-slate-300">Work Email</label><input name="email" required type="email" className="w-full bg-slate-900/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-rose-500" placeholder="john@company.com" /></div>
-                </div>
+                <ContactDetailsFields />
                 <div className="space-y-2">
                   <label className="text-sm font-medium text-slate-300">Subject</label>
                   <select name="subject" className="w-full bg-slate-900/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-rose-500">
-                    <option value="Cloud Migration">Cloud Migration</option><option value="Agentic AI Consulting">Agentic AI Consulting</option><option value="Full Stack Development">Full Stack Development</option><option value="Legacy Modernization">Legacy Modernization</option>
+                    <option value="Cloud Migration">Cloud Migration</option><option value="Agentic AI Consulting">Agentic AI Consulting</option><option value="Full Stack Development">Full Stack Development</option><option value="Legacy Modernization">Legacy Modernization</option><option value="Other">Other</option>
                   </select>
                 </div>
                 <div className="space-y-2"><label className="text-sm font-medium text-slate-300">Message</label><textarea name="message" required className="w-full bg-slate-900/50 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-rose-500 h-32" placeholder="Tell us about your project..." /></div>

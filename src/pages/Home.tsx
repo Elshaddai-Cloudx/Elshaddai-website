@@ -136,6 +136,7 @@ const Home: React.FC = () => {
                                         <option value="Agentic AI Consulting">Agentic AI Consulting</option>
                                         <option value="Full Stack Development">Full Stack Development</option>
                                         <option value="Legacy Modernization">Legacy Modernization</option>
+                                        <option value="Other">Other</option>
                                     </select>
                                 </div>
                                 <div className="space-y-2">

@@ -1,6 +1,6 @@
 /* Palette from the supplied reference, scoped to this page only. */
 .services-industries-page {
-  --si-ivory: #efeee9;
+  --si-ivory: #fdf0d5;
   --si-card: #f8f7f2;
   --si-charcoal: #242522;
   --si-orange: #f0642d;
@@ -22,12 +22,7 @@
 }
 
 .services-industries-page > section:first-child::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  background: url('/images/services-industries-superintelligence-bg.png') center / cover no-repeat;
-  pointer-events: none;
+  display: none;
 }
 
 .services-industries-page > section:first-child > div.relative {
@@ -42,12 +37,12 @@
 
 .services-industries-page > section:first-child h1,
 .services-industries-page > section:first-child > div.relative > p:not(:first-child) {
-  color: #fff !important;
+  color: var(--si-charcoal) !important;
   -webkit-text-fill-color: currentColor !important;
 }
 
 .services-industries-page > section:first-child > div.relative > p:first-child {
-  color: #a7f36b !important;
+  color: #5f0f40 !important;
   -webkit-text-fill-color: currentColor !important;
 }
 
@@ -77,8 +72,8 @@
 }
 
 .services-industries-page a[href="#industries"] {
-  border-color: rgba(255, 255, 255, .65) !important;
-  color: #fff !important;
+  border-color: rgba(36, 37, 34, .35) !important;
+  color: var(--si-charcoal) !important;
 }
 
 .services-industries-page #service-offerings .grid > .glass {

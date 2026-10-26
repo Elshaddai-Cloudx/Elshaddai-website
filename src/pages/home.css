@@ -15,7 +15,25 @@
 }
 
 .home-page > section:first-child {
-  background-color: var(--home-deep) !important;
+  background-color: #fdf0d5 !important;
+  background-image: none !important;
+}
+
+.home-page > section:first-child h1 {
+  color: #18231a !important;
+}
+
+.home-page > section:first-child .inline-flex {
+  background-color: rgba(255, 255, 255, .48) !important;
+  border-color: rgba(53, 22, 79, .14) !important;
+}
+
+.home-page > section:first-child .inline-flex span {
+  color: #5f0f40 !important;
+}
+
+.home-page > section:first-child .text-white.font-bold {
+  color: #18231a !important;
 }
 
 .home-page h1,

@@ -64,9 +64,10 @@ const Navbar: React.FC = () => {
                 {item.label}
               </a>
             ))}
-            <button className="bg-[#BE123C] hover:bg-rose-700 text-white px-6 py-2.5 rounded-full text-base font-bold transition-all shadow-lg shadow-rose-900/25">
-              Sign Up / Login
-            </button>
+            <div className="flex items-center gap-3">
+              <a href="/login" className="rounded-full px-5 py-2.5 text-sm font-bold text-white shadow-lg transition-transform hover:-translate-y-0.5" style={{ background: 'linear-gradient(110deg, #f5427e 0%, #9a6f87 52%, #0c695d 100%)' }}>Login</a>
+              <a href="/signup" className="rounded-full px-5 py-2.5 text-sm font-bold text-white shadow-lg transition-transform hover:-translate-y-0.5" style={{ background: 'linear-gradient(110deg, #0c695d 0%, #9a6f87 52%, #f5427e 100%)' }}>Sign up</a>
+            </div>
           </div>
 
           {/* Mobile Menu Button */}
@@ -92,9 +93,10 @@ const Navbar: React.FC = () => {
               {item.label}
             </a>
           ))}
-          <button className="w-full bg-[#BE123C] text-white py-4 rounded-xl font-bold text-lg">
-            Sign Up / Login
-          </button>
+          <div className="grid grid-cols-2 gap-3">
+            <a href="/login" onClick={() => setIsOpen(false)} className="rounded-xl py-4 text-center font-bold text-white" style={{ background: 'linear-gradient(110deg, #f5427e 0%, #9a6f87 52%, #0c695d 100%)' }}>Login</a>
+            <a href="/signup" onClick={() => setIsOpen(false)} className="rounded-xl py-4 text-center font-bold text-white" style={{ background: 'linear-gradient(110deg, #0c695d 0%, #9a6f87 52%, #f5427e 100%)' }}>Sign up</a>
+          </div>
         </div>
       )}
     </nav>
