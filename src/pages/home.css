@@ -1,0 +1,575 @@
+/* Home page palette adapted from the supplied green digital-marketing reference. */
+.home-page {
+  --home-black: #101211;
+  --home-deep: #cad2c5;
+  --home-green: #00a96b;
+  --home-bright: #00c47a;
+  --home-white: #f4f7f5;
+  --home-muted: #a6b7b0;
+  color: var(--home-white) !important;
+  background: var(--home-black) !important;
+}
+
+.home-page > section {
+  background-color: var(--home-black) !important;
+}
+
+.home-page > section:first-child {
+  background-color: var(--home-deep) !important;
+}
+
+.home-page h1,
+.home-page h2,
+.home-page h3 {
+  color: var(--home-white) !important;
+}
+
+.home-page p.text-slate-300,
+.home-page p.text-slate-400,
+.home-page p.text-slate-500,
+.home-page li.text-slate-300 {
+  color: var(--home-muted) !important;
+}
+
+.home-page [class~="text-[#BE123C]"],
+.home-page [class~="text-rose-400"],
+.home-page [class~="text-rose-500"],
+.home-page [class~="text-orange-500"] {
+  color: var(--home-bright) !important;
+}
+
+.home-page [class~="bg-[#BE123C]"],
+.home-page a.bg-\[\#BE123C\] {
+  background-color: var(--home-green) !important;
+}
+
+.home-page a[class~="bg-[#BE123C]"]:hover {
+  background-color: #008e5b !important;
+}
+
+.home-page [class~="border-rose-500/20"],
+.home-page [class~="border-rose-500/30"],
+.home-page [class~="border-rose-500/40"] {
+  border-color: rgba(0, 196, 122, .28) !important;
+}
+
+.home-page [class~="bg-rose-600/10"],
+.home-page [class~="bg-rose-600/5"],
+.home-page [class~="bg-rose-500/10"],
+.home-page [class~="bg-rose-600/5"],
+.home-page [class~="bg-blue-600/5"],
+.home-page [class~="bg-blue-600/10"],
+.home-page [class~="bg-violet-600/10"],
+.home-page [class~="bg-pink-500/5"] {
+  background-color: rgba(0, 169, 107, .12) !important;
+}
+
+.home-page #services > div > div:first-child h2 {
+  color: var(--home-bright) !important;
+}
+
+.home-page #services .grid > .glass {
+  border-color: rgba(0, 196, 122, .2) !important;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, .24) !important;
+}
+
+.home-page #services .grid > .glass:nth-child(odd) {
+  background: #151a18 !important;
+}
+
+.home-page #services .grid > .glass:nth-child(even) {
+  background: #0a332b !important;
+}
+
+.home-page #services .grid > .glass h3 {
+  color: var(--home-white) !important;
+}
+
+.home-page #services .grid > .glass p {
+  color: #c1ccc7 !important;
+}
+
+.home-page #services .grid > .glass span {
+  background: rgba(0, 196, 122, .1) !important;
+  border-color: rgba(0, 196, 122, .25) !important;
+  color: #c9f5e2 !important;
+}
+
+.home-page #services .grid > .glass .relative.z-10 > div:first-child {
+  color: var(--home-bright) !important;
+  background: rgba(0, 196, 122, .12) !important;
+}
+
+.home-page #services .grid > .glass > .absolute.inset-0,
+.home-page #services .grid > .glass > .absolute.top-0,
+.home-page #services .grid > .glass > .absolute.-top-12 {
+  background: linear-gradient(135deg, rgba(0, 196, 122, .08), transparent) !important;
+}
+
+.home-page .bg-gradient-to-tr {
+  background-image: linear-gradient(45deg, rgba(0, 169, 107, .3), transparent) !important;
+}
+
+.home-page #industries > div > div:first-child h2 {
+  color: var(--home-green) !important;
+  background-image: none !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+.home-page #industries {
+  background: linear-gradient(112deg, #ff4c22 0%, #f04a20 42%, #8c2428 72%, #351a25 100%) !important;
+}
+
+.home-page #industries .grid > div:not(:last-child) {
+  background-color: #141917 !important;
+  border-color: rgba(0, 196, 122, .2) !important;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, .24) !important;
+}
+
+.home-page #industries .grid > div:not(:last-child) h3 {
+  color: var(--home-white) !important;
+}
+
+.home-page #industries .grid > div:not(:last-child) p {
+  color: var(--home-muted) !important;
+}
+
+.home-page #industries .grid > div:not(:last-child) span {
+  background: rgba(0, 196, 122, .09) !important;
+  border-color: rgba(0, 196, 122, .22) !important;
+  color: #c9f5e2 !important;
+}
+
+.home-page #industries .grid > div:not(:last-child) button {
+  color: var(--home-bright) !important;
+}
+
+.home-page #industries .grid > div:not(:last-child) > .absolute.inset-0 {
+  background: linear-gradient(135deg, rgba(0, 196, 122, .08), transparent) !important;
+}
+
+.home-page #industries .grid > div:last-child {
+  background: linear-gradient(145deg, #00a96b, #07533e) !important;
+}
+
+.home-page #industries .grid > div:last-child h3,
+.home-page #industries .grid > div:last-child p {
+  color: #fff !important;
+}
+
+.home-page #industries .grid > div:last-child button {
+  color: #064431 !important;
+}
+
+.home-page #contact .glass {
+  background-color: #151a18 !important;
+  border-color: rgba(0, 196, 122, .18) !important;
+}
+
+.home-page #contact input,
+.home-page #contact textarea,
+.home-page #contact select {
+  background-color: #0b100e !important;
+  border-color: rgba(0, 196, 122, .2) !important;
+}
+
+.home-page #contact label {
+  color: #d2ded8 !important;
+}
+
+.home-page #contact .text-purple-400,
+.home-page #contact .text-emerald-400 {
+  color: var(--home-bright) !important;
+}
+
+.home-page #contact input:focus,
+.home-page #contact textarea:focus {
+  border-color: var(--home-green) !important;
+}
+
+.contact-page #contact {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 0 56px;
+}
+
+@media (max-width: 767px) {
+  .contact-page #contact {
+    min-height: 100vh;
+    align-items: flex-start;
+    padding: 112px 0 48px;
+  }
+}
+
+.home-page > section.data-architecture-section {
+  background:
+    radial-gradient(ellipse at 12% 10%, rgba(184, 173, 255, .2), transparent 34rem),
+    #f8f8fc !important;
+}
+
+.home-page .data-architecture-intro h2,
+.home-page .infosys-product-copy h3 {
+  color: #171735 !important;
+}
+
+.home-page .data-architecture-intro > p:not(.data-architecture-kicker),
+.home-page .infosys-product-copy p {
+  color: #55566e !important;
+}
+
+.contact-page {
+  min-height: 100vh;
+  background-color: #cad2c5 !important;
+  background-image:
+    linear-gradient(rgba(202, 210, 197, .58), rgba(202, 210, 197, .58)),
+    url('/images/contact-page-bg.jpeg') !important;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #18231a !important;
+}
+
+.contact-page > #contact {
+  background: transparent !important;
+}
+
+.contact-page #contact h1,
+.contact-page #contact .text-white {
+  color: #18231a !important;
+}
+
+.contact-page #contact p.text-slate-400,
+.contact-page #contact p.text-slate-500 {
+  color: #465348 !important;
+}
+
+.contact-page #contact .glass {
+  background: #a7c957 !important;
+  border-color: rgba(24, 35, 26, .18) !important;
+  box-shadow: 0 18px 45px rgba(43, 58, 28, .12) !important;
+}
+
+.contact-page #contact input,
+.contact-page #contact textarea,
+.contact-page #contact select {
+  background-color: #cad2c5 !important;
+  border-color: rgba(24, 35, 26, .24) !important;
+  color: #18231a !important;
+}
+
+.contact-page #contact input::placeholder,
+.contact-page #contact textarea::placeholder {
+  color: #536151 !important;
+}
+
+.contact-page #contact label {
+  color: #263627 !important;
+}
+
+.contact-page #contact .text-rose-400,
+.contact-page #contact .text-purple-400,
+.contact-page #contact .text-emerald-400 {
+  color: #263627 !important;
+}
+
+.contact-page #contact input:focus,
+.contact-page #contact textarea:focus,
+.contact-page #contact select:focus {
+  border-color: #405d20 !important;
+}
+
+.contact-page #contact form > button[type="submit"] {
+  background: #263a22 !important;
+  color: #fff !important;
+  box-shadow: 0 14px 28px rgba(38, 58, 34, .18) !important;
+}
+
+/* Homepage carousel accent palette. */
+.home-page > section:first-child [class~="text-[#BE123C]"],
+.home-page > section:first-child [class~="text-emerald-400"] {
+  color: #7e22ce !important;
+}
+
+.home-page > section:first-child a[class~="bg-[#BE123C]"] {
+  background: linear-gradient(110deg, #7e22ce 0%, #ec4899 100%) !important;
+  box-shadow: 0 14px 30px rgba(126, 34, 206, .22) !important;
+}
+
+.home-page > section:first-child a[class~="bg-[#BE123C]"]:hover {
+  background: linear-gradient(110deg, #6b21a8 0%, #db2777 100%) !important;
+}
+
+.home-page > section:first-child .text-slate-300,
+.home-page > section:first-child .text-slate-400,
+.home-page > section:first-child .text-slate-500 {
+  color: #7f1d3f !important;
+}
+
+/* Recolor the two requested sections on the homepage only. */
+.home-page > section#contact {
+  background-color: #5f0f40 !important;
+}
+
+.home-page > section.testimonials-section {
+  padding: 96px 0 104px;
+  background: #fff !important;
+  color: #17172b !important;
+  overflow: hidden;
+}
+
+.testimonials-inner {
+  width: min(1240px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.testimonials-header {
+  max-width: 780px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.testimonials-eyebrow {
+  margin: 0 0 14px !important;
+  color: #078b62 !important;
+  font-size: 18px !important;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+
+.testimonials-header h2 {
+  margin: 0 0 16px !important;
+  color: #32124b !important;
+  font-size: clamp(43.2px, 6vw, 69.6px);
+  font-weight: 800 !important;
+  line-height: 1.04;
+  letter-spacing: -.045em;
+}
+
+.testimonials-header h2 em {
+  color: #078b62 !important;
+  font-family: Georgia, serif;
+  font-weight: 600;
+}
+
+.testimonials-title-gradient,
+.testimonials-intro,
+.testimonials-disclaimer-gradient {
+  color: transparent !important;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.testimonials-title-gradient {
+  background-image: linear-gradient(90deg, #7f00ff, #e100ff, #ff4d8d);
+}
+
+.testimonials-intro {
+  max-width: 700px;
+  margin: 0 auto 18px !important;
+  background-image: linear-gradient(90deg, #00f5ff, #5e60ce, #7400b8);
+  font-size: 19.2px !important;
+  font-weight: 700 !important;
+  line-height: 1.7;
+}
+
+.testimonials-disclaimer-gradient {
+  background-image: linear-gradient(90deg, #ff1744, #b5179e, #7209b7);
+}
+
+.testimonials-disclaimer {
+  display: inline-block;
+  max-width: 700px;
+  margin: 0 !important;
+  padding: 9px 13px;
+  border-radius: 8px;
+  background: #f3f5f2;
+  color: #4d5a53 !important;
+  font-size: 14.4px !important;
+  line-height: 1.55;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 20px;
+}
+
+.testimonial-card {
+  min-width: 0;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  padding: 25px 25px 22px;
+  border: 1px solid #eceef0;
+  border-radius: 18px;
+  background: #fff;
+  color: #17172b;
+  box-shadow: 0 10px 28px rgba(20, 24, 29, .08);
+  transition: transform .25s ease, background-color .25s ease, color .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  border-color: #078b62;
+  background: #078b62;
+  color: #fff;
+  box-shadow: 0 18px 38px rgba(7, 139, 98, .22);
+}
+
+.testimonial-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.testimonial-mark {
+  height: 36px;
+  color: #078b62;
+  font-family: Georgia, serif;
+  font-size: 62.4px;
+  line-height: 1;
+}
+
+.testimonial-draft-tag {
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: #e8f5ef;
+  color: #087d5a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.testimonial-card h3 {
+  margin: 0 0 5px !important;
+  color: #17172b !important;
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+.testimonial-category {
+  margin: 0 0 14px !important;
+  color: #6e7077 !important;
+  font-size: 14.4px !important;
+  line-height: 1.5;
+}
+
+.testimonial-card blockquote {
+  margin: 0 0 22px;
+  color: #393a43;
+  font-size: 16.8px;
+  line-height: 1.65;
+}
+
+.testimonial-reviewer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #eceef0;
+}
+
+.testimonial-avatar {
+  width: 35px;
+  height: 35px;
+  flex: 0 0 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8f5ef;
+  color: #087d5a;
+  font-size: 13.2px;
+  font-weight: 800;
+}
+
+.testimonial-reviewer strong,
+.testimonial-reviewer small {
+  display: block;
+  color: #252630;
+  font-size: 13.2px;
+  line-height: 1.45;
+}
+
+.testimonial-reviewer small {
+  color: #747680;
+}
+
+.testimonial-reviewer .testimonial-location {
+  font-size: 13.2px;
+  line-height: 1.35;
+}
+
+.testimonial-card:hover .testimonial-mark,
+.testimonial-card:hover h3,
+.testimonial-card:hover .testimonial-category,
+.testimonial-card:hover blockquote,
+.testimonial-card:hover .testimonial-reviewer strong,
+.testimonial-card:hover .testimonial-reviewer small {
+  color: #fff !important;
+}
+
+.testimonial-card:hover .testimonial-draft-tag,
+.testimonial-card:hover .testimonial-avatar {
+  background: rgba(255, 255, 255, .18);
+  color: #fff;
+}
+
+.testimonial-card:hover .testimonial-reviewer {
+  border-color: rgba(255, 255, 255, .32);
+}
+
+@media (max-width: 900px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-page > section.testimonials-section {
+    padding: 68px 0 76px;
+  }
+
+  .testimonials-inner {
+    width: calc(100% - 36px);
+  }
+
+  .testimonials-header {
+    margin-bottom: 28px;
+    text-align: left;
+  }
+
+  .testimonials-eyebrow {
+    font-size: 15.6px !important;
+  }
+
+  .testimonials-header h2 {
+    font-size: clamp(40.8px, 12vw, 55.2px);
+  }
+
+  .testimonials-intro {
+    font-size: 16.8px !important;
+  }
+
+  .testimonials-grid {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    margin-right: -18px;
+    padding: 2px 18px 18px 2px;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+  }
+
+  .testimonial-card {
+    min-height: 310px;
+    flex: 0 0 min(84vw, 340px);
+    scroll-snap-align: start;
+  }
+}

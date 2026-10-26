@@ -1,0 +1,224 @@
+.home-page > section.happy-clients-section {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(4rem, 7vw, 6.25rem) 1.5rem;
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(40, 154, 255, .2), transparent 34rem),
+    radial-gradient(ellipse at 88% 100%, rgba(123, 47, 247, .16), transparent 32rem),
+    #07162f !important;
+  color: #fff;
+}
+
+.happy-clients-inner {
+  width: min(82rem, 100%);
+  margin: 0 auto;
+}
+
+.happy-clients-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.happy-clients-kicker {
+  margin: 0 0 .65rem;
+  color: #76d9ff;
+  font-size: .75rem;
+  font-weight: 750;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+.home-page .happy-clients-heading h2 {
+  margin: 0;
+  color: #fff !important;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  font-weight: 750;
+  letter-spacing: -.055em;
+  line-height: 1.05;
+}
+
+.happy-clients-intro {
+  max-width: 45rem;
+  margin: .8rem 0 0;
+  color: #b8c8df;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.happy-clients-controls {
+  display: flex;
+  flex: 0 0 auto;
+  gap: .65rem;
+  padding-bottom: .15rem;
+}
+
+.happy-clients-controls button {
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border: 1px solid rgba(192, 219, 255, .3);
+  border-radius: 50%;
+  background: rgba(17, 41, 76, .62);
+  color: #eaf6ff;
+  cursor: pointer;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.happy-clients-controls button:hover {
+  transform: translateY(-2px);
+  border-color: #78d9ff;
+  background: #163d70;
+}
+
+.happy-clients-controls svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.happy-clients-track {
+  display: grid;
+  grid-auto-columns: calc((100% - 3.3rem) / 4);
+  grid-auto-flow: column;
+  gap: 1.1rem;
+  overflow-x: auto;
+  padding: .25rem .15rem 1rem;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(130, 183, 238, .5) transparent;
+}
+
+.happy-client-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(157, 194, 239, .28);
+  border-radius: 1.1rem;
+  background: linear-gradient(155deg, rgba(30, 60, 99, .92), rgba(12, 28, 55, .96));
+  box-shadow: 0 18px 38px rgba(0, 5, 18, .28), inset 0 1px rgba(255, 255, 255, .08);
+  scroll-snap-align: start;
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.happy-client-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(129, 219, 255, .75);
+  box-shadow: 0 24px 44px rgba(0, 5, 18, .36), 0 0 24px rgba(69, 169, 255, .13);
+}
+
+.happy-client-logo {
+  height: 10.5rem;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: #fff;
+}
+
+.happy-client-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.happy-client-copy {
+  min-height: 10.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1rem 1rem 1.1rem;
+}
+
+.home-page .happy-client-copy h3 {
+  margin: 0 0 .4rem;
+  color: #f6f9ff !important;
+  font-size: clamp(.95rem, 1.2vw, 1.12rem);
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.25;
+}
+
+.happy-client-focus {
+  margin: 0 0 .35rem;
+  color: #c5d8ef;
+  font-size: .78rem;
+  line-height: 1.45;
+}
+
+.happy-client-location {
+  margin: 0;
+  color: #91aaca;
+  font-size: .7rem;
+  line-height: 1.4;
+}
+
+.happy-client-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  margin-top: auto;
+  padding-top: .75rem;
+  color: #e7f5ff;
+  font-size: .68rem;
+  font-weight: 700;
+}
+
+.happy-client-link svg {
+  width: .85rem;
+  height: .85rem;
+}
+
+@media (max-width: 900px) {
+  .happy-clients-track {
+    grid-auto-columns: calc((100% - 1.1rem) / 2);
+  }
+}
+
+@media (max-width: 560px) {
+  .home-page > section.happy-clients-section {
+    padding: 3.8rem 1rem;
+  }
+
+  .happy-clients-heading {
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.3rem;
+  }
+
+  .happy-clients-kicker {
+    font-size: .63rem;
+  }
+
+  .home-page .happy-clients-heading h2 {
+    font-size: 2rem;
+  }
+
+  .happy-clients-intro {
+    max-width: 20rem;
+    font-size: .85rem;
+  }
+
+  .happy-clients-controls {
+    gap: .4rem;
+  }
+
+  .happy-clients-controls button {
+    width: 2.3rem;
+    height: 2.3rem;
+  }
+
+  .happy-clients-track {
+    grid-auto-columns: 82%;
+    gap: .9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .happy-client-card,
+  .happy-clients-controls button {
+    transition: none;
+  }
+}

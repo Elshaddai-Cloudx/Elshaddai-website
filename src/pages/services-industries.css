@@ -1,0 +1,219 @@
+/* Palette from the supplied reference, scoped to this page only. */
+.services-industries-page {
+  --si-ivory: #efeee9;
+  --si-card: #f8f7f2;
+  --si-charcoal: #242522;
+  --si-orange: #f0642d;
+  --si-muted: #74736e;
+  background: var(--si-ivory) !important;
+  color: var(--si-charcoal) !important;
+}
+
+.services-industries-page > section,
+.services-industries-page #service-offerings,
+.services-industries-page #industries {
+  background-color: var(--si-ivory) !important;
+}
+
+.services-industries-page > section:first-child {
+  background-image: none !important;
+  border-color: #d9d7cf !important;
+  isolation: isolate;
+}
+
+.services-industries-page > section:first-child::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: url('/images/services-industries-superintelligence-bg.png') center / cover no-repeat;
+  pointer-events: none;
+}
+
+.services-industries-page > section:first-child > div.relative {
+  z-index: 2;
+}
+
+.services-industries-page > section:first-child > .absolute {
+  opacity: .16 !important;
+  background-image: linear-gradient(rgba(255, 255, 255, .12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, .12) 1px, transparent 1px) !important;
+}
+
+.services-industries-page > section:first-child h1,
+.services-industries-page > section:first-child > div.relative > p:not(:first-child) {
+  color: #fff !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+.services-industries-page > section:first-child > div.relative > p:first-child {
+  color: #a7f36b !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+.services-industries-page h1,
+.services-industries-page #service-offerings h2,
+.services-industries-page #industries h2,
+.services-industries-page #industries > div > div:first-child > p {
+  color: var(--si-charcoal) !important;
+  background-image: none !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+.services-industries-page p {
+  color: var(--si-muted) !important;
+}
+
+.services-industries-page > section:first-child > div > p:first-child,
+.services-industries-page #service-offerings > div > div:first-child > p,
+.services-industries-page #industries h2 span {
+  color: var(--si-orange) !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+.services-industries-page a[href="#service-offerings"] {
+  background: var(--si-orange) !important;
+  color: #fff !important;
+}
+
+.services-industries-page a[href="#industries"] {
+  border-color: rgba(255, 255, 255, .65) !important;
+  color: #fff !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass {
+  border-width: 1px !important;
+  border-color: #d9d7cf !important;
+  box-shadow: 0 12px 32px rgba(36, 37, 34, .06) !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n + 1) {
+  background: var(--si-card) !important;
+  color: var(--si-charcoal) !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n + 2) {
+  background: var(--si-charcoal) !important;
+  border-color: var(--si-charcoal) !important;
+  color: var(--si-card) !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n) {
+  background: var(--si-orange) !important;
+  border-color: var(--si-orange) !important;
+  color: #fff !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass > .absolute.inset-0,
+.services-industries-page #service-offerings .grid > .glass > .absolute.-top-12 {
+  display: none !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass > .absolute.top-0 {
+  background: var(--si-orange) !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n + 1) h3,
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n + 1) p {
+  color: var(--si-charcoal) !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n + 2) h3,
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n + 2) p,
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n) h3,
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n) p {
+  color: #fff !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n + 1) .relative.z-10 > div:first-child {
+  background: #e8e6df !important;
+  color: var(--si-orange) !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n + 2) .relative.z-10 > div:first-child,
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n) .relative.z-10 > div:first-child {
+  background: rgba(255, 255, 255, .14) !important;
+  color: #fff !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass span {
+  background: rgba(255, 255, 255, .14) !important;
+  color: inherit !important;
+  border-color: rgba(255, 255, 255, .28) !important;
+}
+
+.services-industries-page #service-offerings .grid > .glass:nth-child(3n + 1) span {
+  background: #efeee9 !important;
+  color: var(--si-charcoal) !important;
+  border-color: #d9d7cf !important;
+}
+
+.services-industries-page #industries > div > div:first-child > p:first-child {
+  color: var(--si-orange) !important;
+}
+
+.services-industries-page #industries .grid > div:not(:last-child) {
+  border-color: #d9d7cf !important;
+  box-shadow: 0 12px 32px rgba(36, 37, 34, .08) !important;
+}
+
+.services-industries-page #industries .grid > div:not(:last-child):nth-child(3n + 1) {
+  background: var(--si-card) !important;
+}
+
+.services-industries-page #industries .grid > div:not(:last-child):nth-child(3n + 2) {
+  background: var(--si-charcoal) !important;
+  border-color: var(--si-charcoal) !important;
+}
+
+.services-industries-page #industries .grid > div:not(:last-child):nth-child(3n) {
+  background: var(--si-orange) !important;
+  border-color: var(--si-orange) !important;
+}
+
+.services-industries-page #industries .grid > div:not(:last-child) > .absolute.inset-0 {
+  display: none !important;
+}
+
+.services-industries-page #industries .grid > div:not(:last-child) h3,
+.services-industries-page #industries .grid > div:not(:last-child) p,
+.services-industries-page #industries .grid > div:not(:last-child) button {
+  color: var(--si-charcoal) !important;
+}
+
+.services-industries-page #industries .grid > div:not(:last-child):nth-child(3n + 2) h3,
+.services-industries-page #industries .grid > div:not(:last-child):nth-child(3n + 2) p,
+.services-industries-page #industries .grid > div:not(:last-child):nth-child(3n + 2) button,
+.services-industries-page #industries .grid > div:not(:last-child):nth-child(3n) h3,
+.services-industries-page #industries .grid > div:not(:last-child):nth-child(3n) p,
+.services-industries-page #industries .grid > div:not(:last-child):nth-child(3n) button {
+  color: #fff !important;
+}
+
+.services-industries-page #industries .grid > div:not(:last-child) span {
+  background: rgba(36, 37, 34, .06) !important;
+  color: var(--si-charcoal) !important;
+  border-color: rgba(36, 37, 34, .14) !important;
+}
+
+.services-industries-page #industries .grid > div:not(:last-child):nth-child(3n + 2) span,
+.services-industries-page #industries .grid > div:not(:last-child):nth-child(3n) span {
+  background: rgba(255, 255, 255, .13) !important;
+  color: #fff !important;
+  border-color: rgba(255, 255, 255, .28) !important;
+}
+
+.services-industries-page #industries .grid > div:last-child {
+  background: var(--si-charcoal) !important;
+  color: #fff !important;
+}
+
+.services-industries-page #industries .grid > div:last-child h3,
+.services-industries-page #industries .grid > div:last-child p {
+  color: #fff !important;
+}
+
+.services-industries-page #industries .grid > div:last-child button {
+  background: var(--si-orange) !important;
+  color: #fff !important;
+}
