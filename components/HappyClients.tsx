@@ -7,14 +7,14 @@ import {
 import './happy-clients.css';
 
 const clients = [
-  { name: 'GraceSoft', logo: 'gracesoft.webp', focus: 'Security · Microsoft Defender and patching', location: 'Thuckalay, Tamil Nadu' },
+  { name: 'GraceSoft', logo: 'gracesoft.webp', focus: 'Security · Microsoft Defender and patching', location: 'Tuticorin, Tamil Nadu' },
   { name: 'Fragments Digital', logo: 'fragments-digital.webp', focus: 'AI chatbot · Medical customer interactions', location: 'Marthandam, Tamil Nadu' },
   { name: 'Sparsh Infotech', logo: 'sparsh-infotech.webp', focus: 'AI chatbot · Credit card collections', location: 'Ambattur, Chennai' },
   { name: 'PyCon Solutions', logo: 'pycon-solutions.webp', focus: 'AI chatbot · CCTV cameras and radios', location: 'Thiruvananthapuram, Kerala' },
   { name: 'Integer Software Solutions', logo: 'integer-software-solutions.webp', focus: 'AI product development · Project management', location: 'Indiranagar, Bangalore' },
-  { name: 'David CAD Center', logo: 'david-cad-center.webp', focus: 'AI product development · HR and attendance', location: 'Indiranagar, Bangalore' },
-  { name: 'B Cloud Solutions', logo: 'b-cloud-solutions.webp', focus: 'Data and AI · XML insights and web scraping', location: 'Kochi, Kerala' },
-  { name: 'JTech Automation', logo: 'jtech-automation.webp', focus: 'Cloud and data modernization · PostgreSQL', location: 'Vivek Nagar, Bangalore' },
+  { name: 'Dyvik CAD Centre', logo: 'david-cad-center.webp', focus: 'AI product development · HR and attendance', location: 'Indiranagar, Bangalore' },
+  { name: 'Be Cloud Solutions', logo: 'b-cloud-solutions.webp', focus: 'Data and AI · XML insights and web scraping', location: 'Kochi, Kerala' },
+  { name: 'JiTech Product Development & Automation', logo: 'jtech-automation.webp', focus: 'Cloud and data modernization · PostgreSQL', location: 'Vivek Nagar, Bangalore' },
   { name: 'Mar Ephraim Engineering College', logo: 'mar-ephraim-engineering-college.webp', focus: 'AI chatbot · Research RAG', location: 'Marthandam, Tamil Nadu' },
   { name: 'Trimala Video Vision', logo: 'trimala-video-vision.webp', focus: 'Web application · Payments and balances', location: 'Parassala, Kerala' },
   { name: 'Amistad Solutions', logo: 'amistad-solutions.webp', focus: 'AI product development · Inventory and RAG chatbot', location: 'Monday Market, Kanyakumari District, Tamil Nadu' },

@@ -24,6 +24,7 @@ nav.about-site-nav{top:10px;left:50%;transform:translateX(-50%);width:min(1180px
 }
 .about-person-pm .about-person-image img{object-position:center 18%;transform:scale(1.04)}
 .about-person-pm:hover .about-person-image img{transform:scale(1.08)}
+.about-person-jees-jose .about-person-image img{object-fit:contain;object-position:center;background:#d9d8d0}
 .about-person-fullstack .about-person-image img{object-position:center 38%;transform:scale(1.28)}
 .about-person-fullstack:hover .about-person-image img{transform:scale(1.32)}
 .about-person-azure-engineer .about-person-image img{object-position:center 33%;transform:scale(1)}

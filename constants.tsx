@@ -22,9 +22,9 @@ import {
 import { Service, Industry, NavItem, TeamMember } from './types';
 
 export const NAV_ITEMS: NavItem[] = [
-  { label: 'Services & Industries', href: '/services-industries' },
-  { label: 'Cloud & Security', href: '/cloud-security' },
-  { label: 'Super Intelligence', href: '/super-intelligence' },
+  { label: 'services', href: '/services-industries' },
+  { label: 'security', href: '/cloud-security' },
+  { label: 'SI', href: '/super-intelligence' },
   { label: 'About', href: '/about-us' },
   { label: 'Contact', href: '/contact' },
 ];
@@ -171,7 +171,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     name: 'Gorlin Sushma',
     role: 'CEO & Founder',
     bio: 'Visionary leader with 15+ years in banking and FinTech.',
-    imageUrl: '/images/sushma2.png',
+    imageUrl: '/images/sushma2.svg',
     linkedinUrl: 'https://www.linkedin.com/in/gorlin-sushma-a0a177135/'
   },
   {
@@ -179,32 +179,47 @@ export const TEAM_MEMBERS: TeamMember[] = [
     name: 'Leon Gladston',
     role: 'Co Founder & CTO',
     bio: 'Cloud, AI, and BigData specialist delivering secure migrations, legacy modernization, and large-scale data ingestion for telecom enterprises..',
-    imageUrl: '/images/leon1.png',
+    imageUrl: '/images/leon-gladston.jpg',
     linkedinUrl: 'https://linkedin.com'
   },
   {
     id: 'pm',
-    name: 'Nisha Kadenchery',
-    role: 'Senior Project Manager',
+    name: 'Pearly Robert M',
+    role: 'HR Manager',
     bio: 'Agile practitioner ensuring seamless delivery of complex cloud transformation projects.',
-    imageUrl: '/images/nisha-kadenchery.png',
-    linkedinUrl: 'https://linkedin.com'
+    imageUrl: '/images/pearly-robert-updated.svg',
+    linkedinUrl: 'https://www.linkedin.com/in/pearly-robert-m-4a7a5744a/'
+  },
+  {
+    id: 'jees-jose',
+    name: 'Jees Jose',
+    role: 'IT Project Co-ordinator',
+    bio: 'Technical business analyst and software engineer with 15+ years of experience in leadership and workflow optimization. Skilled in Next.js, Python, and React.',
+    imageUrl: '/images/jees-jose.svg',
+    linkedinUrl: 'https://www.linkedin.com/in/jees-jose-3185b3117/'
   },
   {
     id: 'azure-sme',
     name: 'Gowtham Raj',
-    role: 'SME - Azure Cloud',
-    bio: 'Certified Azure Solutions Architect Expert helping clients navigate the Microsoft ecosystem.',
-    imageUrl: '/images/gowtham2.png',
-    linkedinUrl: 'https://linkedin.com'
+    role: 'Azure Architect',
+    bio: 'Azure Architect with 15+ years of experience in cloud infrastructure, Azure administration, Site Reliability Engineering, automation, DevOps, and enterprise IT operations. Proven expertise in designing, implementing, and modernizing Azure cloud ecosystems using best-practice architecture, automation, security governance, and CI/CD pipelines. Skilled in migration, cloud governance, infrastructure modernization, IaaS, PaaS, hybrid cloud, and enterprise identity management.',
+    imageUrl: '/images/gowtham2.svg',
+    linkedinUrl: 'https://www.linkedin.com/in/gowtham-raj-346951147/'
   },
   {
     id: 'fullstack',
     name: 'Bhagya lakshmi',
     role: 'Full Stack Consultant',
     bio: 'Expert in React, Node.js, and modern frontend architectures for scalable applications.',
-    imageUrl: '/images/bhagya-lakshmi.png',
+    imageUrl: '/images/bhagya-lakshmi-updated.jpeg',
     linkedinUrl: 'https://linkedin.com'
+  },
+  {
+    id: 'tech-support-officer',
+    name: 'Jonathan Reed',
+    role: 'Tech Support Officer',
+    bio: 'Helps employees resolve technical issues, maintain devices and accounts, and keep day-to-day systems running smoothly.',
+    imageUrl: '/images/jonathan-reed.svg',
   },
    {
     id: 'azure-engineer',

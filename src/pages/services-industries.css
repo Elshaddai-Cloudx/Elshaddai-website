@@ -16,9 +16,22 @@
 }
 
 .services-industries-page > section:first-child {
-  background-image: none !important;
+  position: relative;
+  min-height: 430px;
+  display: grid;
+  align-items: center;
+  background-color: #00ef00 !important;
+  background-image: url('/images/services-industries-robot-bg.png') !important;
+  background-size: cover !important;
+  background-position: center 56% !important;
+  background-repeat: no-repeat !important;
   border-color: #d9d7cf !important;
   isolation: isolate;
+}
+
+@media (max-width: 640px) {
+  .services-industries-page > section:first-child { min-height: 480px; }
+  .services-industries-page > section:first-child { background-position: 58% center !important; }
 }
 
 .services-industries-page > section:first-child::before {
@@ -30,14 +43,12 @@
 }
 
 .services-industries-page > section:first-child > .absolute {
-  opacity: .16 !important;
-  background-image: linear-gradient(rgba(255, 255, 255, .12) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, .12) 1px, transparent 1px) !important;
+  display: none;
 }
 
 .services-industries-page > section:first-child h1,
 .services-industries-page > section:first-child > div.relative > p:not(:first-child) {
-  color: var(--si-charcoal) !important;
+  color: #fff !important;
   -webkit-text-fill-color: currentColor !important;
 }
 

@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { NAV_ITEMS } from '../constants';
 import { useLocation } from 'react-router-dom';
+import './Navbar.css';
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -58,8 +59,8 @@ const Navbar: React.FC = () => {
               <a
                 key={item.label}
                 href={item.href}
-                className="text-lg font-semibold text-[#35164f] hover:text-[#4b2470] transition-colors"
-                style={{ WebkitTextStroke: '0.7px white' }}
+                aria-current={pathname === item.href ? 'page' : undefined}
+                className={`site-nav-link text-lg font-semibold text-[#35164f] ${pathname === item.href ? 'is-active' : ''}`}
               >
                 {item.label}
               </a>
@@ -86,8 +87,8 @@ const Navbar: React.FC = () => {
             <a
               key={item.label}
               href={item.href}
-              className="block text-xl font-bold text-[#35164f] hover:text-[#4b2470]"
-              style={{ WebkitTextStroke: '0.7px white' }}
+              aria-current={pathname === item.href ? 'page' : undefined}
+              className={`site-nav-link site-nav-link-mobile block text-xl font-bold text-[#35164f] ${pathname === item.href ? 'is-active' : ''}`}
               onClick={() => setIsOpen(false)}
             >
               {item.label}

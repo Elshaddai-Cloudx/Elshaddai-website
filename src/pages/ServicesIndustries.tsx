@@ -7,8 +7,7 @@ import './services-industries.css';
 const ServicesIndustries: React.FC = () => (
   <div className="services-industries-page min-h-screen bg-[#24252A] text-slate-100">
     <section className="relative overflow-hidden border-b border-white/10 bg-gradient-to-br from-[#24252A] via-slate-900 to-[#3b172a] py-28">
-      <div className="absolute inset-0 opacity-20" style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px)', backgroundSize: '56px 56px' }} />
-      <div className="relative mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+      <div className="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
         <p className="mb-4 text-sm font-bold uppercase tracking-[.24em] text-[#BE123C]">Capabilities across every sector</p>
         <h1 className="text-4xl font-extrabold text-white md:text-6xl">Services &amp; Industries</h1>
         <p className="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-slate-300">Explore the cloud, security, engineering, and automation services we bring to the industries we serve.</p>

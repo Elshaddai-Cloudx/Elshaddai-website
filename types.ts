@@ -26,5 +26,5 @@ export interface TeamMember {
   role: string;
   bio: string;
   imageUrl: string;
-  linkedinUrl: string;
+  linkedinUrl?: string;
 }

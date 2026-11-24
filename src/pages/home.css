@@ -254,12 +254,12 @@
 
 .contact-page #contact h1,
 .contact-page #contact .text-white {
-  color: #18231a !important;
+  color: #fff !important;
 }
 
 .contact-page #contact p.text-slate-400,
 .contact-page #contact p.text-slate-500 {
-  color: #465348 !important;
+  color: #fff !important;
 }
 
 .contact-page #contact .glass {
@@ -282,13 +282,13 @@
 }
 
 .contact-page #contact label {
-  color: #263627 !important;
+  color: #fff !important;
 }
 
 .contact-page #contact .text-rose-400,
 .contact-page #contact .text-purple-400,
 .contact-page #contact .text-emerald-400 {
-  color: #263627 !important;
+  color: #fff !important;
 }
 
 .contact-page #contact input:focus,
@@ -304,6 +304,10 @@
 }
 
 /* Homepage carousel accent palette. */
+.home-page > section:first-child {
+  background: linear-gradient(120deg, #fff0f3 0%, #ffba08 100%) !important;
+}
+
 .home-page > section:first-child [class~="text-[#BE123C]"],
 .home-page > section:first-child [class~="text-emerald-400"] {
   color: #7e22ce !important;

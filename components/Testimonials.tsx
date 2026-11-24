@@ -3,7 +3,7 @@ import React from 'react';
 const testimonials = [
   {
     company: 'GraceSoft',
-    location: 'Thuckalay, Tamil Nadu',
+    location: 'Tuticorin, Tamil Nadu',
     category: 'Security · Microsoft Defender and patching',
     quote: 'The phased approach to Microsoft Defender setup and security patching helped us organize the rollout across replica and production environments.',
     reviewer: 'Aravind Menon',
@@ -42,7 +42,7 @@ const testimonials = [
     role: 'Project Director',
   },
   {
-    company: 'David CAD Center',
+    company: 'Dyvik CAD Centre',
     location: 'Indiranagar, Bangalore',
     category: 'AI product development · HR and attendance',
     quote: 'The attendance and HR management systems bring AI-enabled capabilities to our workforce management tools.',
@@ -50,7 +50,7 @@ const testimonials = [
     role: 'HR Systems Manager',
   },
   {
-    company: 'B Cloud Solutions',
+    company: 'Be Cloud Solutions',
     location: 'Kochi, Kerala',
     category: 'Data and AI · XML insights and web scraping',
     quote: 'The XML insights bot and web scraping interface address two distinct data needs, including information extraction for cellular operators.',
@@ -58,7 +58,7 @@ const testimonials = [
     role: 'Data Engineering Lead',
   },
   {
-    company: 'JTech Automation',
+    company: 'JiTech Product Development & Automation',
     location: 'Vivek Nagar, Bangalore',
     category: 'Cloud and data modernization · PostgreSQL',
     quote: 'The modernization work brought together our cloud infrastructure and PostgreSQL database deployment behind a load balancer.',
