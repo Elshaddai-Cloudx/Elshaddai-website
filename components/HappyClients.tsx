@@ -123,8 +123,6 @@ const HappyClients: React.FC = () => {
           className="happy-clients-track"
           ref={trackRef}
           aria-label="Client companies"
-          onMouseEnter={() => { pausedRef.current = true; }}
-          onMouseLeave={() => { pausedRef.current = false; }}
         >
           {[0, 1, 2].map(renderClientGroup)}
         </div>
