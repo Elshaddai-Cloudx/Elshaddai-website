@@ -53,7 +53,7 @@ const CloudSecurity: React.FC = () => {
       <a href="#cs-cloud"><span>03</span> Cloud foundations</a><i />
       <a href="#cs-security"><span>04</span> Security operations</a><i />
       <a href="#cs-compliance"><span>05</span> Compliance</a>
-      <a className="cs-quick-cta" href="/contact">Talk to an expert <ArrowRight size={15} /></a>
+      <a className="cs-quick-cta" href="mailto:elshaddai.cloud@hotmail.com?subject=Talk%20to%20a%20cloud%20security%20expert">Talk to an expert <ArrowRight size={15} /></a>
     </div>
 
     <section className="cs-enterprise" aria-labelledby="cs-enterprise-title">
@@ -86,7 +86,7 @@ const CloudSecurity: React.FC = () => {
 
     <section className="cs-compliance" id="cs-compliance"><div className="cs-container"><div className="cs-section-heading"><div><span className="cs-eyebrow">04 / COMPLIANCE &amp; ASSURANCE</span><h2>Clear evidence.<br />More confident audits.</h2></div><p>Build an audit-ready evidence repository aligned with PCI DSS controls, with a practical structure for assessment, documentation and ongoing monitoring.</p></div><div className="cs-compliance-layout"><div className="cs-evidence-card"><div className="cs-evidence-heading"><FileCheck2 size={22} /><div><span>PCI DSS / EVIDENCE LIBRARY</span><b>Organized for review</b></div></div><div className="cs-evidence-list"><span><i>01</i> Audit management</span><span><i>02</i> Scope definition</span><span><i>03</i> Risk assessment</span><span><i>04</i> Network security</span><span><i>05</i> Data protection</span><span><i>06</i> Access control</span><span><i>07</i> Logging &amp; monitoring</span><span><i>08</i> Testing &amp; governance</span></div></div><div className="cs-compliance-aside"><div className="cs-compliance-number">12<span>PCI DSS<br />requirement areas</span></div><p>Keep evidence structured, controls mapped and audit preparation moving with less friction.</p><ul><li><BadgeCheck size={16} /> Faster evidence reviews</li><li><BadgeCheck size={16} /> Clearer control mapping</li><li><BadgeCheck size={16} /> Ongoing readiness</li></ul></div></div></div></section>
 
-    <section className="cs-cta"><div className="cs-container cs-cta-inner"><div><span className="cs-eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><h2>Build with confidence.</h2><p>Talk with our team about cloud transformation, security posture or compliance readiness.</p></div><a className="cs-btn cs-btn-light" href="/contact">Start a conversation <ArrowRight size={17} /></a></div></section>
+    <section className="cs-cta"><div className="cs-container cs-cta-inner"><div><span className="cs-eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><h2>Build with confidence.</h2><p>Talk with our team about cloud transformation, security posture or compliance readiness.</p></div><a className="cs-btn cs-btn-light" href="mailto:elshaddai.cloud@hotmail.com?subject=Cloud%20security%20conversation">Start a conversation <ArrowRight size={17} /></a></div></section>
   </main>
   );
 };

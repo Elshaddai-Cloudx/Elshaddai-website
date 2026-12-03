@@ -144,9 +144,6 @@ const DataArchitectureGallery: React.FC = () => {
             Building custom intelligence, modernizing cloud infrastructure, and scaling personalized customer engagement all depend on a single operational constant:{' '}
             <strong>disciplined data architecture</strong>.
           </p>
-          <p>
-            Without high-integrity data pipelines, custom model training lacks foundational precision, cloud migration merely relocates technical debt, and automated marketing campaigns yield generic output.
-          </p>
         </header>
 
         <div className="data-architecture-grid" aria-label="Elshaddai product platforms">

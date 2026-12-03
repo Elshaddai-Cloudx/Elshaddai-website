@@ -15,12 +15,11 @@
 }
 
 .home-page > section:first-child {
-  background-color: #fdf0d5 !important;
-  background-image: none !important;
+  background: #fff !important;
 }
 
 .home-page > section:first-child h1 {
-  color: #18231a !important;
+  color: #fff !important;
 }
 
 .home-page > section:first-child .inline-flex {
@@ -305,7 +304,7 @@
 
 /* Homepage carousel accent palette. */
 .home-page > section:first-child {
-  background: linear-gradient(120deg, #fff0f3 0%, #ffba08 100%) !important;
+  background: #fff !important;
 }
 
 .home-page > section:first-child [class~="text-[#BE123C]"],
@@ -314,18 +313,30 @@
 }
 
 .home-page > section:first-child a[class~="bg-[#BE123C]"] {
-  background: linear-gradient(110deg, #7e22ce 0%, #ec4899 100%) !important;
-  box-shadow: 0 14px 30px rgba(126, 34, 206, .22) !important;
+  background: linear-gradient(110deg, #40916c 0%, #ffc300 100%) !important;
+  box-shadow: 0 14px 30px rgba(64, 145, 108, .22) !important;
 }
 
 .home-page > section:first-child a[class~="bg-[#BE123C]"]:hover {
-  background: linear-gradient(110deg, #6b21a8 0%, #db2777 100%) !important;
+  background: linear-gradient(110deg, #347957 0%, #e6b000 100%) !important;
+}
+
+.home-page > section:first-child .home-agent-button {
+  background: linear-gradient(110deg, #6a994e 0%, #ffba08 50%, #dc2f02 100%) !important;
+  border-color: rgba(255, 255, 255, .35) !important;
+  color: #171717 !important;
+}
+
+.home-page > section:first-child .home-secondary-gradient-button {
+  background: linear-gradient(110deg, #52b788 0%, #ff2908 50%, #ffcc00 100%) !important;
+  border-color: rgba(255, 255, 255, .35) !important;
+  color: #171717 !important;
 }
 
 .home-page > section:first-child .text-slate-300,
 .home-page > section:first-child .text-slate-400,
 .home-page > section:first-child .text-slate-500 {
-  color: #7f1d3f !important;
+  color: #fff !important;
 }
 
 /* Recolor the two requested sections on the homepage only. */
@@ -340,6 +351,11 @@
   overflow: hidden;
 }
 
+.home-retained-sections p {
+  font-size: clamp(1.1rem, 1.25vw, 1.25rem) !important;
+  line-height: 1.6;
+}
+
 .testimonials-inner {
   width: min(1240px, calc(100% - 48px));
   margin: 0 auto;
@@ -347,7 +363,7 @@
 
 .testimonials-header {
   max-width: 780px;
-  margin: 0 auto 42px;
+  margin: 0 auto 28px;
   text-align: center;
 }
 
@@ -360,7 +376,7 @@
 }
 
 .testimonials-header h2 {
-  margin: 0 0 16px !important;
+  margin: 0 !important;
   color: #32124b !important;
   font-size: clamp(43.2px, 6vw, 69.6px);
   font-weight: 800 !important;
@@ -563,7 +579,7 @@
   }
 
   .testimonials-header {
-    margin-bottom: 28px;
+    margin-bottom: 20px;
     text-align: left;
   }
 
@@ -594,4 +610,88 @@
     flex: 0 0 min(84vw, 340px);
     scroll-snap-align: start;
   }
+}
+
+/* Keep the retained homepage sections on the same ivory and plum palette. */
+.home-page.home-retained-sections {
+  --home-black: #FEFEFA;
+  --home-deep: #FBE8EE;
+  --home-green: #DE3163;
+  --home-bright: #702963;
+  --home-white: #36454F;
+  --home-muted: #66747C;
+  color: #36454F !important;
+  background: #FEFEFA !important;
+}
+
+.home-page.home-retained-sections > section {
+  color: #36454F !important;
+  background-color: #FEFEFA !important;
+}
+
+.home-page.home-retained-sections > section.testimonials-section {
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(222, 49, 99, .09), transparent 36rem),
+    radial-gradient(ellipse at 92% 100%, rgba(112, 41, 99, .08), transparent 34rem),
+    #FEFEFA !important;
+  color: #36454F !important;
+}
+
+.home-page.home-retained-sections .testimonials-section h2,
+.home-page.home-retained-sections .testimonials-section h3,
+.home-page.home-retained-sections .testimonials-section strong {
+  color: #36454F !important;
+}
+
+.home-page.home-retained-sections .testimonials-section p,
+.home-page.home-retained-sections .testimonials-section span {
+  color: #66747C;
+}
+
+.home-page.home-retained-sections .testimonials-section em,
+.home-page.home-retained-sections .testimonials-section .testimonial-accent {
+  color: #DE3163 !important;
+}
+
+.home-page.home-retained-sections .testimonials-eyebrow,
+.home-page.home-retained-sections .testimonials-header h2 em,
+.home-page.home-retained-sections .testimonial-mark {
+  color: #DE3163 !important;
+}
+
+.home-page.home-retained-sections .testimonials-title-gradient {
+  background-image: linear-gradient(90deg, #DE3163, #702963) !important;
+}
+
+.home-page.home-retained-sections .testimonials-intro,
+.home-page.home-retained-sections .testimonials-disclaimer-gradient {
+  background-image: linear-gradient(90deg, #702963, #DE3163) !important;
+}
+
+.home-page.home-retained-sections .testimonials-section article,
+.home-page.home-retained-sections .testimonials-section .testimonial-card {
+  border-color: rgba(112, 41, 99, .16) !important;
+  background: linear-gradient(145deg, #FEFEFA, #FBE8EE) !important;
+  color: #36454F !important;
+  box-shadow: 0 16px 38px rgba(54, 69, 79, .1) !important;
+}
+
+.home-page.home-retained-sections .testimonial-card:hover {
+  border-color: #702963 !important;
+  background: linear-gradient(145deg, #702963, #481A40) !important;
+  color: #FEFEFA !important;
+  box-shadow: 0 18px 38px rgba(112, 41, 99, .22) !important;
+}
+
+.home-page.home-retained-sections .testimonial-draft-tag,
+.home-page.home-retained-sections .testimonial-avatar {
+  background: #FBE8EE !important;
+  color: #702963 !important;
+}
+
+.home-page.home-retained-sections .testimonials-section button,
+.home-page.home-retained-sections .testimonials-section a[class*="button"] {
+  border-color: rgba(112, 41, 99, .24) !important;
+  background: linear-gradient(110deg, #DE3163 0%, #702963 100%) !important;
+  color: #FEFEFA !important;
 }

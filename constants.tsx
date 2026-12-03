@@ -22,11 +22,11 @@ import {
 import { Service, Industry, NavItem, TeamMember } from './types';
 
 export const NAV_ITEMS: NavItem[] = [
-  { label: 'services', href: '/services-industries' },
-  { label: 'security', href: '/cloud-security' },
+  { label: 'Services', href: '/services-industries' },
+  { label: 'Security', href: '/cloud-security' },
   { label: 'SI', href: '/super-intelligence' },
   { label: 'About', href: '/about-us' },
-  { label: 'Contact', href: '/contact' },
+  { label: 'Blogs', href: '/blogs' },
 ];
 
 export const SERVICES: Service[] = [

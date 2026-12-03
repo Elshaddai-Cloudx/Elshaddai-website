@@ -4,9 +4,8 @@ FROM public.ecr.aws/lambda/nodejs:20
 # Copy package files
 COPY package*.json ./
 
-# Install production dependencies including express and serverless-http
-RUN npm install --production && \
-    npm install express serverless-http
+# Install the production dependencies, including the S3 API.
+RUN npm ci --omit=dev
 
 # Copy the built React app
 COPY build/ ./build/

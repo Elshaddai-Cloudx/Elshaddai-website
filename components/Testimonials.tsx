@@ -97,15 +97,8 @@ const Testimonials: React.FC = () => (
       <header className="testimonials-header">
         <p className="testimonials-eyebrow">Trusted by teams building with AI and cloud</p>
         <h2 id="testimonials-title">
-          <span className="testimonials-title-gradient">Trusted partnerships.</span><br />
-          <em>Practical technology.</em>
+          <span className="testimonials-title-gradient">Trusted partnerships.</span>
         </h2>
-        <p className="testimonials-intro">
-          Elshaddai Cloud Solutions delivers AI-powered applications, cloud modernization, security solutions, and intelligent automation tailored to business needs.
-        </p>
-        <p className="testimonials-disclaimer">
-          <span className="testimonials-disclaimer-gradient">Draft examples for client review. The quotes, reviewer names, and roles below are unverified and are not genuine endorsements unless confirmed and approved by each client.</span>
-        </p>
       </header>
 
       <div className="testimonials-grid" aria-label="Draft testimonial examples">

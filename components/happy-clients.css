@@ -3,10 +3,10 @@
   overflow: hidden;
   padding: clamp(4rem, 7vw, 6.25rem) 1.5rem;
   background:
-    radial-gradient(ellipse at 12% 0%, rgba(40, 154, 255, .2), transparent 34rem),
-    radial-gradient(ellipse at 88% 100%, rgba(123, 47, 247, .16), transparent 32rem),
-    #07162f !important;
-  color: #fff;
+    radial-gradient(ellipse at 12% 0%, rgba(222, 49, 99, .12), transparent 34rem),
+    radial-gradient(ellipse at 88% 100%, rgba(112, 41, 99, .1), transparent 32rem),
+    #FEFEFA !important;
+  color: #36454F;
 }
 
 .happy-clients-inner {
@@ -24,7 +24,7 @@
 
 .happy-clients-kicker {
   margin: 0 0 .65rem;
-  color: #76d9ff;
+  color: #702963;
   font-size: .75rem;
   font-weight: 750;
   letter-spacing: .15em;
@@ -33,7 +33,7 @@
 
 .home-page .happy-clients-heading h2 {
   margin: 0;
-  color: #fff !important;
+  color: #36454F !important;
   font-size: clamp(2rem, 4vw, 3.4rem);
   font-weight: 750;
   letter-spacing: -.055em;
@@ -43,7 +43,7 @@
 .happy-clients-intro {
   max-width: 45rem;
   margin: .8rem 0 0;
-  color: #b8c8df;
+  color: #66747C;
   font-size: 1rem;
   line-height: 1.65;
 }
@@ -60,18 +60,18 @@
   width: 2.75rem;
   height: 2.75rem;
   place-items: center;
-  border: 1px solid rgba(192, 219, 255, .3);
+  border: 1px solid rgba(112, 41, 99, .24);
   border-radius: 50%;
-  background: rgba(17, 41, 76, .62);
-  color: #eaf6ff;
+  background: linear-gradient(110deg, #DE3163 0%, #702963 100%);
+  color: #FEFEFA;
   cursor: pointer;
   transition: background .2s ease, border-color .2s ease, transform .2s ease;
 }
 
 .happy-clients-controls button:hover {
   transform: translateY(-2px);
-  border-color: #78d9ff;
-  background: #163d70;
+  border-color: #702963;
+  background: linear-gradient(110deg, #702963 0%, #481A40 100%);
 }
 
 .happy-clients-controls svg {
@@ -107,17 +107,17 @@
   min-width: 0;
   flex: 0 0 calc((min(82rem, 100vw - 3rem) - 3.3rem) / 4);
   overflow: hidden;
-  border: 1px solid rgba(157, 194, 239, .28);
+  border: 1px solid rgba(112, 41, 99, .18);
   border-radius: 1.1rem;
-  background: linear-gradient(155deg, rgba(30, 60, 99, .92), rgba(12, 28, 55, .96));
-  box-shadow: 0 18px 38px rgba(0, 5, 18, .28), inset 0 1px rgba(255, 255, 255, .08);
+  background: linear-gradient(155deg, #FEFEFA, #FBE8EE);
+  box-shadow: 0 18px 38px rgba(54, 69, 79, .12), inset 0 1px rgba(255, 255, 255, .8);
   transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
 }
 
 .happy-client-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(129, 219, 255, .75);
-  box-shadow: 0 24px 44px rgba(0, 5, 18, .36), 0 0 24px rgba(69, 169, 255, .13);
+  border-color: rgba(222, 49, 99, .65);
+  box-shadow: 0 24px 44px rgba(54, 69, 79, .16), 0 0 24px rgba(112, 41, 99, .12);
 }
 
 .happy-client-logo {
@@ -125,7 +125,7 @@
   display: grid;
   place-items: center;
   padding: 1rem;
-  background: #fff;
+  background: #FEFEFA;
 }
 
 .happy-client-logo img {
@@ -145,7 +145,7 @@
 
 .home-page .happy-client-copy h3 {
   margin: 0 0 .4rem;
-  color: #f6f9ff !important;
+  color: #36454F !important;
   font-size: clamp(.95rem, 1.2vw, 1.12rem);
   font-weight: 700;
   letter-spacing: -.02em;
@@ -154,14 +154,14 @@
 
 .happy-client-focus {
   margin: 0 0 .35rem;
-  color: #c5d8ef;
+  color: #66747C;
   font-size: .78rem;
   line-height: 1.45;
 }
 
 .happy-client-location {
   margin: 0;
-  color: #91aaca;
+  color: #66747C;
   font-size: .7rem;
   line-height: 1.4;
 }
@@ -172,7 +172,7 @@
   gap: .35rem;
   margin-top: auto;
   padding-top: .75rem;
-  color: #e7f5ff;
+  color: #702963;
   font-size: .68rem;
   font-weight: 700;
 }

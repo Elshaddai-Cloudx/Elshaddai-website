@@ -20,11 +20,7 @@
   min-height: 430px;
   display: grid;
   align-items: center;
-  background-color: #00ef00 !important;
-  background-image: url('/images/services-industries-robot-bg.png') !important;
-  background-size: cover !important;
-  background-position: center 56% !important;
-  background-repeat: no-repeat !important;
+  background: linear-gradient(110deg, #e9d8a6 0%, #33ff55 50%, #1a759f 100%) !important;
   border-color: #d9d7cf !important;
   isolation: isolate;
 }
@@ -222,4 +218,35 @@
 .services-industries-page #industries .grid > div:last-child button {
   background: var(--si-orange) !important;
   color: #fff !important;
+}
+
+.services-industries-page > section.data-architecture-section {
+  background:
+    radial-gradient(ellipse at 12% 10%, rgba(184, 173, 255, .2), transparent 34rem),
+    #f8f8fc !important;
+  color: #171735 !important;
+}
+
+.services-industries-page .data-architecture-kicker {
+  color: #e35a2b !important;
+}
+
+.services-industries-page .data-architecture-intro > p:not(.data-architecture-kicker) {
+  color: #53536b !important;
+}
+
+.services-industries-page .data-architecture-intro strong {
+  color: #211a54 !important;
+}
+
+.services-industries-page .infosys-product-eyebrow {
+  color: #77758e !important;
+}
+
+.services-industries-page .infosys-product-category {
+  color: #77758b !important;
+}
+
+.services-industries-page .infosys-product-description {
+  color: #24243f !important;
 }

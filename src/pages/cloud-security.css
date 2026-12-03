@@ -52,3 +52,9 @@ nav.cs-site-nav{top:10px;left:50%;transform:translateX(-50%);width:min(1180px,ca
   .cs-shadrach-image { height: 36vh; min-height: 220px; }
   .cs-shadrach-copy { padding: 22px; }
 }
+
+/* The shared site header now takes up space in the document flow. */
+.cs-hero-content { padding-top: 0; }
+@media(max-width:600px) {
+  .cs-hero-content { padding-top: 24px; }
+}

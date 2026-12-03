@@ -70,6 +70,38 @@ fi
 
 ROLE_ARN=$(aws iam get-role --role-name ${ROLE_NAME} --query 'Role.Arn' --output text)
 
+# Grant the Lambda role access only to the blog content and image prefixes.
+BLOG_S3_BUCKET="${BLOG_S3_BUCKET:-elshaddai-blog-content}"
+BLOG_S3_PREFIX="${BLOG_S3_PREFIX#/}"
+BLOG_S3_PREFIX="${BLOG_S3_PREFIX%/}"
+if [ -n "${BLOG_S3_PREFIX}" ]; then BLOG_S3_PREFIX="${BLOG_S3_PREFIX}/"; fi
+cat > /tmp/blog-s3-policy.json << EOF
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::${BLOG_S3_BUCKET}",
+      "Condition": { "StringLike": { "s3:prefix": ["${BLOG_S3_PREFIX}articles/", "${BLOG_S3_PREFIX}articles/*"] } }
+    },
+    {
+      "Effect": "Allow",
+      "Action": ["s3:GetObject", "s3:PutObject"],
+      "Resource": [
+        "arn:aws:s3:::${BLOG_S3_BUCKET}/${BLOG_S3_PREFIX}articles/*",
+        "arn:aws:s3:::${BLOG_S3_BUCKET}/${BLOG_S3_PREFIX}images/*"
+      ]
+    }
+  ]
+}
+EOF
+aws iam put-role-policy \
+    --role-name ${ROLE_NAME} \
+    --policy-name BlogContentS3Access \
+    --policy-document file:///tmp/blog-s3-policy.json
+echo -e "${GREEN}✓ Scoped blog S3 permissions attached for ${BLOG_S3_BUCKET}${NC}"
+
 # Create or update Lambda function
 echo -e "\n${YELLOW}[3/4] Creating/Updating Lambda function...${NC}"
 
